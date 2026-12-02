@@ -4,6 +4,12 @@
   "private": true,
   "type": "module",
   "description": "One-click refresh of the OpenCode model catalog into the DeepSeek Harness Models settings page, grouped by protocol, with per-conversation session routing.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
   "keywords": [
     "deepseek-harness",
     "dsh",

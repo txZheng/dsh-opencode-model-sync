@@ -20,6 +20,14 @@ follows [Keep a Changelog](https://keepachangelog.com/) and the project uses
 - `LICENSE` (MIT), `CHANGELOG.md`, a minimal GitHub Actions CI that runs
   `node --check` on both entry points, and expanded README troubleshooting.
 
+### Fixed
+
+- Restored the `exports` map (`.`, `./client`, `./locale/*.json`, `./icon`).
+  The metadata pass dropped it while `dsh.client` stayed declared, so the
+  host's client-modules registry refused to compose the bundle — "declares
+  dsh.client but exports no \"./client\" bundle" — and the required `modules`
+  plugin failed, aborting the whole profile boot.
+
 ## [0.1.0] - 2026-12-01
 
 ### Added
