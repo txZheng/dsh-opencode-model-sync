@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "OpenCode 模型同步",
+    "description": "在「设置 → 模型」的每条 OpenCode 提供商卡片上加一个同步按钮：读取该提供商公开的模型目录，按线上协议重建它的路由，新上架的模型不必再手工改配置就能出现在列表里。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

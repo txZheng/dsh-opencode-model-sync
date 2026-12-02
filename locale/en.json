@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "OpenCode model sync",
+    "description": "Adds a sync action to each OpenCode provider card in Settings → Models. It reads the provider's public model listing and rebuilds that provider's routes from it, one route per wire protocol, so newly released models appear without editing configuration.",
+    "detail": "docs/DETAIL.md"
+  }
+}
