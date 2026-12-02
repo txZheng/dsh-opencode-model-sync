@@ -1,5 +1,5 @@
 {
-  "name": "dsh-opencode-model-sync",
+  "name": "@local/dsh-opencode-model-sync",
   "version": "0.1.1",
   "private": true,
   "type": "module",

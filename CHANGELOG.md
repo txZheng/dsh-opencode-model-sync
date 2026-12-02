@@ -8,8 +8,10 @@ follows [Keep a Changelog](https://keepachangelog.com/) and the project uses
 
 ### Changed
 
-- Renamed the package from the scoped `@local/dsh-opencode-model-sync` to
-  `dsh-opencode-model-sync` so the npm name matches the GitHub repository.
+- Kept the scoped package name `@local/dsh-opencode-model-sync` (the profile
+  registers this bundle as a `link:` dependency under that exact name, matching
+  the convention of every other local bundle); added repository metadata so the
+  GitHub repo is discoverable from `package.json`.
 - Added package metadata: `keywords`, `license`, `author`, `repository`,
   `engines` (`node >= 18`).
 
