@@ -1,0 +1,34 @@
+# Changelog
+
+All notable changes to this bundle are documented here. The format loosely
+follows [Keep a Changelog](https://keepachangelog.com/) and the project uses
+[Semantic Versioning](https://semver.org/).
+
+## [0.1.1] - 2026-12-02
+
+### Changed
+
+- Renamed the package from the scoped `@local/dsh-opencode-model-sync` to
+  `dsh-opencode-model-sync` so the npm name matches the GitHub repository.
+- Added package metadata: `keywords`, `license`, `author`, `repository`,
+  `engines` (`node >= 18`).
+
+### Added
+
+- `LICENSE` (MIT), `CHANGELOG.md`, a minimal GitHub Actions CI that runs
+  `node --check` on both entry points, and expanded README troubleshooting.
+
+## [0.1.0] - 2026-12-01
+
+### Added
+
+- Initial release.
+- Client half: one-click refresh of the OpenCode catalog into the Models
+  settings page, writing the models grouped by protocol into three routes
+  (Anthropic messages, OpenAI Chat Completions, OpenAI Responses).
+- Host half: `llm-pi-ai/request-headers` hook injecting a **per-conversation**
+  `x-opencode-session` value (static route header remains as fallback), plus a
+  transparent `globalThis.fetch` probe logging connection failures.
+- Diagnostic log at `~/.dsh/opencode-session-headers.log` with a 64 KiB cap,
+  disabled via `DSH_OPENCODE_HEADER_LOG=0`.
+- Bilingual docs (`docs/DETAIL.md`, `docs/DETAIL.zh.md`) and UI locales.

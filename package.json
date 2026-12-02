@@ -1,14 +1,24 @@
 {
-  "name": "@local/dsh-opencode-model-sync",
-  "version": "0.1.0",
+  "name": "dsh-opencode-model-sync",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
-  "description": "One-click refresh of the OpenCode model catalog into the Models settings page.",
-  "exports": {
-    ".": "./index.js",
-    "./client": "./client.js",
-    "./locale/*.json": "./locale/*.json",
-    "./icon": "./icon.svg"
+  "description": "One-click refresh of the OpenCode model catalog into the DeepSeek Harness Models settings page, grouped by protocol, with per-conversation session routing.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-bundle",
+    "opencode",
+    "llm-pi-ai",
+    "model-catalog"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "txZheng"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/txZheng/dsh-opencode-model-sync.git"
   },
   "files": [
     "index.js",
@@ -18,6 +28,9 @@
     "docs",
     "icon.svg"
   ],
+  "engines": {
+    "node": ">=18"
+  },
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },
     "client": {
