@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-opencode-model-sync',
+  id: 'dsh-opencode-model-sync',
   factory(require) {
     const React = require('react')
     const h = React.createElement
@@ -203,7 +203,7 @@ window.__ModuleLoader__.load({
         ctx.slots.inject(SLOT, () => ctx.slots.register({
           name: SLOT,
           key: SETTINGS_NS,
-          id: '@local/dsh-opencode-model-sync/refresh',
+          id: 'dsh-opencode-model-sync/refresh',
           locale: NS,
         }, Button))
       },

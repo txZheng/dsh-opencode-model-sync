@@ -1,6 +1,6 @@
 {
-  "name": "@local/dsh-opencode-model-sync",
-  "version": "0.1.1",
+  "name": "dsh-opencode-model-sync",
+  "version": "0.1.2",
   "private": true,
   "type": "module",
   "description": "One-click refresh of the OpenCode model catalog into the DeepSeek Harness Models settings page, grouped by protocol, with per-conversation session routing.",

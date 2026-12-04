@@ -4,6 +4,16 @@ All notable changes to this bundle are documented here. The format loosely
 follows [Keep a Changelog](https://keepachangelog.com/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.1.2] - 2026-12-04
+
+### Changed
+
+- Renamed the package from `@local/dsh-opencode-model-sync` to
+  `dsh-opencode-model-sync` (unscoped), matching `dsh-approval-ping` and
+  `dsh-multitask`; the install source is the GitHub repo either way, the
+  scoped name was only a leftover from the `link:` era. Plugin config keyed
+  by the old module name resets on update.
+
 ## [0.1.1] - 2026-12-02
 
 ### Changed
